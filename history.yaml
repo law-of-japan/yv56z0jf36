@@ -1,0 +1,67 @@
+schemaVersion: loj-history/v1alpha1
+record:
+  id: yv56z0jf36
+  label: 刑法（明治十三年太政官布告第三十六號）
+sources:
+- id: hourei-zensho-m13
+  kind: other
+  title: 『法令全書』明治十三年（内閣官報局）国立国会図書館デジタルコレクション 資料ID 787960
+  uri: https://dl.ndl.go.jp/pid/787960/1/80
+  glyphPreservation: preserved
+  fixed: sha256:9536b24f4bbebfad78b5083515825c9fd4dc4b7c09e7821641cd6094079db68a image/jpeg 80コマ; sha256:54b8c873d47d3517b160ae32417e84a82a5b39320d421767d9921d76ce287fdf image/jpeg 81コマ; sha256:91887ff0b056382022eb8827a9edd51f6550b01148c70123970d0b130299c39b image/jpeg 82コマ; sha256:460443b108bcfa78d4229198b890f8f37728c51858cb2f04595527ba0403da59 image/jpeg 83コマ; sha256:a94021e73f42b01ccf82910ba74d47c29c026726d81808313f6682756b1fbed4 image/jpeg 84コマ; sha256:c83120d980ae344442b25942ee6ad4a624e8f0a755b2d31e03dacd89c78166af image/jpeg 85コマ; sha256:2c76c79ede9f30c9662cd90edfdfadacaa198559284bacee4171c85e85eab837 image/jpeg 86コマ; sha256:8b5614a51adb71843fd884df976f70f27687198bd42f6f0ac2ff9f366ec4a4b0 image/jpeg 87コマ; sha256:b15d5c77e23f074a343f2087f5f9f47b9803e4962b4ee19b00b9b6230bb81ef8 image/jpeg 88コマ; sha256:e8a843425da960461fc59915479c2e0fdf99d33d305076660796621042b3b35a image/jpeg 89コマ; sha256:ced70ef2c818edcbb222c6ce9be7301f8a9ceac9cebadf04038b53f0882cf93c image/jpeg 90コマ; sha256:072daf28697f6e958595bee8aa2f0c0a18e06c18a237c3bef0960b7561316da6 image/jpeg 91コマ; sha256:265a69ee6a2bcdd4b5ccc78be17ddb345d43bc5584689b2bcfea490062e7b12b image/jpeg 92コマ; sha256:e5a774db52acad27387f9fc18907876d5c0406bd4329e26275c9edcf99af7cf7 image/jpeg 93コマ; sha256:5bd124b638f9747420770077471bd1cd9bc83a4a449829c4c1e2ab4c90a932f1 image/jpeg 94コマ; sha256:449314ffbba8b59c81d796fc097a06494da7e05e3be032cd0b8be45a0d271d02 image/jpeg 95コマ; sha256:a99787e5d41dbf75f31d3a0ff7fb02fc14a3a4e154a16f7ae5040dcdc18f2d96 image/jpeg 96コマ; sha256:566533ddf275b4dac427863358cdcffdd98230017189ab75fc2f89a7973efa7d image/jpeg 97コマ; sha256:c783b978d8abdb968f79b71ee11c29af745d920e54d54065b7a03e8ee8dd37e4 image/jpeg 98コマ; sha256:5c350de8f6839203668a0d9ecac7b9c6b16ce088f8feedf9133261528e3cf4be image/jpeg 99コマ; sha256:1efd87c5cd5c6bb5e105970f084352fe57c493fe368b041b0a075457b8d55f35 image/jpeg 100コマ; sha256:dd8fa74838e3844dbd1849fad3d7ba585eecd2289739f6d1792a86382f5a2739 image/jpeg 101コマ; sha256:224f007c4a6f822aebfea947efab2b8bafb28ef4ffcbf0629eac6f9cbf16b1e4 image/jpeg 102コマ; sha256:ed86942ce30404561c5ea2b81fb4147eb999fdee7aa90b924942744cec4d5140 image/jpeg 103コマ; sha256:b847b0fad0ff8ced65dcfa98ec1d420bf2bbc793dc797cfa66817a75b781ef70 image/jpeg 104コマ; sha256:5a9f574b73b8687fa3f678a4949a98c6daf0c3925364397c407303ff9f60f292 image/jpeg 105コマ; sha256:5d742c698e2a472cd3f2a9cac44a0f1de4fe5a39a42bd2057825dbefab8956a6 image/jpeg 106コマ; sha256:ee17fa1e7fe85c58ebc25f3e7f649f74cc6c4729ff6c9b16f80055b620e041be image/jpeg 107コマ; sha256:efd17462ab0a295e61020f2e3930df02e86f202aec4c14bf19a2c5a2626efaa7 image/jpeg 108コマ; sha256:0976ac02447b6b7132c1d8508f2caf1a1bff6f120a0c83042ad7133bfbd1da16 image/jpeg 109コマ; sha256:a1ae1f9d2d24d322e5dd41fa91d564411a13409afdc2f58383e018b21c938b7e image/jpeg 110コマ; sha256:b0dd25d046ab16fc03f75846608cb389a6988fd099e601326b591a3e7b883b09 image/jpeg 111コマ
+- id: hourei-zensho-m14
+  kind: other
+  title: 『法令全書』明治十四年（内閣官報局）国立国会図書館デジタルコレクション 資料ID 787961
+  uri: https://dl.ndl.go.jp/pid/787961/1/38
+  glyphPreservation: preserved
+  fixed: sha256:8436fabfa6cdc6fc6416956fd03ccc5875bcd93600b73a8be95cc2640088e51f image/jpeg 38コマ
+- id: transcription-ws
+  kind: other
+  title: Wikisource 刑法 (明治13年太政官布告第36号)（法令全書を底本とする翻刻）
+  uri: https://ja.wikisource.org/wiki/%E5%88%91%E6%B3%95_(%E6%98%8E%E6%B2%BB13%E5%B9%B4%E5%A4%AA%E6%94%BF%E5%AE%98%E5%B8%83%E5%91%8A%E7%AC%AC36%E5%8F%B7)
+  glyphPreservation: unknown
+relations: []
+revisions:
+- id: bn6djts3
+  label: 制定時
+  origin: enactment
+  effective:
+    state: date
+    value: '1882-01-01'
+    raw: 明治十五年一月一日
+    precision: day
+    delegation:
+      raw: 但實際施行ノ期日ハ追テ布告スヘキ事
+      evidence:
+      - source: hourei-zensho-m13
+        locator: 80コマ左頁 一〇一頁 第三十六號 布告文
+    determinedBy:
+      record:
+        id: x0mhdt3hef
+        label: 明治十四年太政官布告第三十六號
+      evidence:
+      - source: hourei-zensho-m14
+        locator: 38コマ左頁 一五頁 第三十六號 布告文「刑法治罪法來明治十五年一月一日ヨリ施行候條此旨布告候事」
+    evidence:
+    - source: hourei-zensho-m14
+      locator: 38コマ左頁 一五頁 第三十六號 布告文
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: hourei-zensho-m13
+      locator: 第三十六號 布告文（80コマ左頁 一〇一頁）
+    - source: hourei-zensho-m13
+      locator: 別册 刑法目錄（80コマ左頁〜83コマ右頁 一〇一〜一〇六頁）
+    - source: hourei-zensho-m13
+      locator: 第一條〜第四百三十條（83コマ右頁 一〇六頁〜111コマ左頁 一六三頁）
+    glyphCheck: unverified
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 布告の正誤は未調査。第三編第二章第四節の見出しは紙面では「節四節」と印刷されているが、見出しの形（HEAD-01）に合わないため、目錄と節の順により「第四節」と起こした。第四百一條の「寄藏」は紙面のまま収めた
+  status: active
+coverage:
+  state: unconfirmed
