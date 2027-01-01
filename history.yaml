@@ -32,6 +32,28 @@ sources:
   uri: https://dl.ndl.go.jp/pid/2947781/1/1
   glyphPreservation: preserved
   fixed: sha256:63ee1036441b8a3e652b3c59fca5b432f60e8e2a3646866027a216c59cbc20fd image/jpeg 1コマ
+- id: kanpo-19070424
+  kind: promulgation
+  title: 明治四十年四月二十四日官報第七千百四十二號（国立国会図書館デジタルコレクション pid/2950488）
+  uri: https://dl.ndl.go.jp/pid/2950488/1/1
+  glyphPreservation: preserved
+  fixed: sha256:deb105de8a23845a359fd49dc84eec5884b3a7d9375ade236bbea32af816a58d image/jpeg 1コマ
+- id: kanpo-19080328
+  kind: promulgation
+  title: 明治四十一年三月二十八日官報第七千四百二十三號（国立国会図書館デジタルコレクション pid/2950770）
+  uri: https://dl.ndl.go.jp/pid/2950770/1/3
+  glyphPreservation: preserved
+  fixed: sha256:77863819e903ebc3a6b7f3d52f9273a5f505c1e8fce429fa48ef809b4d50f108 image/jpeg 3コマ; sha256:709ff51326a8753875f0257bf5be63951381a97e483110ea6d328e093f1b1f53 image/jpeg 4コマ
+- id: kanpo-19080629
+  kind: promulgation
+  title: 明治四十一年六月二十九日官報第七千五百一號（国立国会図書館デジタルコレクション pid/2950848）
+  uri: https://dl.ndl.go.jp/pid/2950848/1/1
+  glyphPreservation: preserved
+  fixed: sha256:db9e14e16126d94f9ac898d0e3c9cdeb3940812d83dbe8bb3b8d33f4b2969161 image/jpeg 1コマ
+- id: ndl-hourei
+  kind: index
+  title: 国立国会図書館 日本法令索引 刑法（明治13年7月17日太政官布告第36号）の法令沿革（2027年1月1日閲覧）
+  uri: https://hourei.ndl.go.jp/simple/detail?lawId=0000000090
 relations:
 - id: rel-m31-11
   type: amends
@@ -119,6 +141,58 @@ relations:
       locator: 22コマ 二五頁 第十四條第二項
     verification:
       state: confirmed
+- id: rel-m40-45
+  type: repeals
+  from:
+    id: bt65hvngjh
+    label: 明治四十年法律第四十五號
+  promulgated:
+    state: date
+    value: '1907-04-24'
+    raw: 明治四十年四月二十四日
+    precision: day
+    evidence:
+    - source: kanpo-19070424
+      locator: 1コマ 官報の発行日
+    verification:
+      state: confirmed
+  evidence:
+  - source: kanpo-19070424
+    locator: 1コマ 七〇七頁 法律第四十五號「明治十三年第三十六號布告刑法ハ此法律施行ノ日ヨリ之ヲ廢止ス」
+  verification:
+    state: confirmed
+  status: active
+  items:
+  - id: i1
+    scope:
+      text: 全部
+    effective:
+      state: date
+      value: '1908-10-01'
+      raw: 明治四十一年十月一日
+      precision: day
+      delegation:
+        raw: 此法律施行ノ期日ハ勅令ヲ以テ之ヲ定ム
+        evidence:
+        - source: kanpo-19070424
+          locator: 1コマ 七〇七頁 法律第四十五號
+      determinedBy:
+        record:
+          id: p2g9fcr73n
+          label: 明治四十一年勅令第百六十三號
+        evidence:
+        - source: kanpo-19080629
+          locator: 1コマ 七一七頁 勅令第百六十三號「刑法ハ明治四十一年十月一日ヨリ之ヲ施行ス」
+      evidence:
+      - source: kanpo-19080629
+        locator: 1コマ 七一七頁 勅令第百六十三號
+      verification:
+        state: confirmed
+    evidence:
+    - source: kanpo-19070424
+      locator: 1コマ 七〇七頁 法律第四十五號「明治十三年第三十六號布告刑法ハ此法律施行ノ日ヨリ之ヲ廢止ス」
+    verification:
+      state: confirmed
 revisions:
 - id: bn6djts3
   label: 制定時
@@ -194,7 +268,56 @@ revisions:
     verification:
       state: confirmed
   applicability:
-    state: unsurveyed
+    state: conditions
+    conditions:
+    - scope:
+        text: 他ノ法律中特ニ期間又ハ金額ヲ定メサル刑
+      text: 他ノ法律ニ定メタル刑ニ付テハ其期間又ハ金額ヲ變更セス但他ノ法律中特ニ期間又ハ金額ヲ定メサル刑ニ付テハ仍ホ舊刑法總則中期間又ハ金額ニ關スル規定ニ從フ
+      evidence:
+      - source: kanpo-19080328
+        locator: 3コマ 六九六頁 法律第二十九號 刑法施行法 第一條（「舊刑法」の定義）
+      - source: kanpo-19080328
+        locator: 4コマ 六九八頁 第二十條
+      verification:
+        state: confirmed
+    - scope:
+        text: 他ノ法律ニ定メタル刑ヲ加重又ハ減輕ス可キ場合
+      text: 他ノ法律ニ定メタル刑ヲ加重又ハ減輕ス可キ場合ニ於テハ第二十三條ノ場合ヲ除ク外舊刑法ノ加減例ニ關スル規定ニ依ル
+      evidence:
+      - source: kanpo-19080328
+        locator: 3コマ 六九六頁 法律第二十九號 刑法施行法 第一條（「舊刑法」の定義）
+      - source: kanpo-19080328
+        locator: 4コマ 六九八頁 第二十一條
+      verification:
+        state: confirmed
+    - scope:
+        text: 左ニ記載シタル舊刑法ノ規定
+      text: |-
+        左ニ記載シタル舊刑法ノ規定ハ當分ノ內刑法施行前ト同一ノ效力ヲ有ス
+        一　第二編第三章第五節
+        二　第百九十八條乃至第二百條
+        三　第二編第四章第七節及ヒ第九節
+        四　第二編第五章第三節
+        五　第三編第二章第四節
+        刑法第八條ノ規定及ヒ本法中他ノ法律ニ關スル規定ハ之ヲ前項ノ規定ニ準用ス
+      evidence:
+      - source: kanpo-19080328
+        locator: 3コマ 六九六頁 法律第二十九號 刑法施行法 第一條（「舊刑法」の定義）
+      - source: kanpo-19080328
+        locator: 4コマ 六九八頁 第二十五條
+      verification:
+        state: confirmed
+        reason: 公布のときの文言で記録した。各号のうち第二編第四章第九節のほかは、後の法律が刑法施行法第二十五條を改めて削っている（docs/amendment-and-repeal.md）
+    - scope:
+        text: 他ノ法律中舊刑法第三十一條又ハ第三十三條ノ規定アル爲メ人ノ資格ニ關シ別段ノ規定ヲ設ケサリシ場合
+      text: 他ノ法律中舊刑法第三十一條又ハ第三十三條ノ規定アル爲メ人ノ資格ニ關シ別段ノ規定ヲ設ケサリシ場合ニ付テハ舊刑法第三十一條及ヒ第三十三條ノ規定ハ人ノ資格ニ關シ刑法施行前ト同一ノ效力ヲ有ス
+      evidence:
+      - source: kanpo-19080328
+        locator: 3コマ 六九六頁 法律第二十九號 刑法施行法 第一條（「舊刑法」の定義）
+      - source: kanpo-19080328
+        locator: 4コマ 六九八頁 第三十七條
+      verification:
+        state: confirmed
   text:
     status: complete
     sources:
@@ -211,5 +334,16 @@ revisions:
       state: unsurveyed
       reason: 布告と民法施行法の正誤は未調査。誤植と見られる第三編第二章第四節の見出しの「節四節」と第四百一條の「寄藏」は、制定時の版と同じく紙面のまま収めた
   status: active
+termination:
+- type: repealed
+  relation: rel-m40-45
 coverage:
   state: unconfirmed
+  surveyed:
+  - text: 日本法令索引の法令沿革を手がかりに、本文を改めた法令として明治三十一年法律第十一號（民法施行法）の1件、廃止した法令として明治四十年法律第四十五號を確かめ、どちらも官報で本文を確かめた。日本法令索引は効力を「一部有効」とする。
+    evidence:
+    - source: ndl-hourei
+      locator: 法令の基本情報（効力）、法令沿革
+  knownGaps:
+  - text: 刑法施行法第二十五條第一項の各号を後に削った法律（明治四十二年法律第四号・第三十九号、明治四十三年法律第五十三号、大正十一年法律第七十一号、平成十年法律第百十四号）は、旧刑法の本文を改めないので関係に記録していない。その結果、廃止の後に効力が残る規定の範囲の変化は、記録に表れない。
+  - text: 刑法施行法のうち、適用の条件に記録した第二十條・第二十一條・第二十五條・第三十七條のほかの規定（刑の対照等）は、条件に当たるかを網羅的に調べていない。
