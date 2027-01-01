@@ -103,14 +103,14 @@
 #### 第一條
 <!-- loj:paragraph number=1 -->
 凡法律ニ於テ罰ス可キ罪別テ三種ト爲ス
-<!-- loj:item number=1 -->
-一　重罪
+<!-- loj:item number=1 display-length=1 -->
+一重罪
 <!-- loj:end-item -->
-<!-- loj:item number=2 -->
-二　輕罪
+<!-- loj:item number=2 display-length=1 -->
+二輕罪
 <!-- loj:end-item -->
-<!-- loj:item number=3 -->
-三　違警罪
+<!-- loj:item number=3 display-length=1 -->
+三違警罪
 <!-- loj:end-item -->
 <!-- loj:end-paragraph -->
 #### 第二條
@@ -150,77 +150,77 @@
 #### 第七條
 <!-- loj:paragraph number=1 -->
 左ニ記載シタル者ヲ以テ重罪ノ主刑ト爲ス
-<!-- loj:item number=1 -->
-一　死刑
+<!-- loj:item number=1 display-length=1 -->
+一死刑
 <!-- loj:end-item -->
-<!-- loj:item number=2 -->
-二　無期徒刑
+<!-- loj:item number=2 display-length=1 -->
+二無期徒刑
 <!-- loj:end-item -->
-<!-- loj:item number=3 -->
-三　有期徒刑
+<!-- loj:item number=3 display-length=1 -->
+三有期徒刑
 <!-- loj:end-item -->
-<!-- loj:item number=4 -->
-四　無期流刑
+<!-- loj:item number=4 display-length=1 -->
+四無期流刑
 <!-- loj:end-item -->
-<!-- loj:item number=5 -->
-五　有期流刑
+<!-- loj:item number=5 display-length=1 -->
+五有期流刑
 <!-- loj:end-item -->
-<!-- loj:item number=6 -->
-六　重懲役
+<!-- loj:item number=6 display-length=1 -->
+六重懲役
 <!-- loj:end-item -->
-<!-- loj:item number=7 -->
-七　輕懲役
+<!-- loj:item number=7 display-length=1 -->
+七輕懲役
 <!-- loj:end-item -->
-<!-- loj:item number=8 -->
-八　重禁獄
+<!-- loj:item number=8 display-length=1 -->
+八重禁獄
 <!-- loj:end-item -->
-<!-- loj:item number=9 -->
-九　輕禁獄
+<!-- loj:item number=9 display-length=1 -->
+九輕禁獄
 <!-- loj:end-item -->
 <!-- loj:end-paragraph -->
 #### 第八條
 <!-- loj:paragraph number=1 -->
 左ニ記載シタル者ヲ以テ輕罪ノ主刑ト爲ス
-<!-- loj:item number=1 -->
-一　重禁錮
+<!-- loj:item number=1 display-length=1 -->
+一重禁錮
 <!-- loj:end-item -->
-<!-- loj:item number=2 -->
-二　輕禁錮
+<!-- loj:item number=2 display-length=1 -->
+二輕禁錮
 <!-- loj:end-item -->
-<!-- loj:item number=3 -->
-三　罰金
+<!-- loj:item number=3 display-length=1 -->
+三罰金
 <!-- loj:end-item -->
 <!-- loj:end-paragraph -->
 #### 第九條
 <!-- loj:paragraph number=1 -->
 左ニ記載シタル者ヲ以テ違警罪ノ主刑ト爲ス
-<!-- loj:item number=1 -->
-一　拘留
+<!-- loj:item number=1 display-length=1 -->
+一拘留
 <!-- loj:end-item -->
-<!-- loj:item number=2 -->
-二　科料
+<!-- loj:item number=2 display-length=1 -->
+二科料
 <!-- loj:end-item -->
 <!-- loj:end-paragraph -->
 #### 第十條
 <!-- loj:paragraph number=1 -->
 左ニ記載シタル者ヲ以テ附加刑ト爲ス
-<!-- loj:item number=1 -->
-一　剝奪公權
+<!-- loj:item number=1 display-length=1 -->
+一剝奪公權
 <!-- loj:end-item -->
-<!-- loj:item number=2 -->
-二　停止公權
+<!-- loj:item number=2 display-length=1 -->
+二停止公權
 <!-- loj:end-item -->
-<!-- loj:item number=3 -->
-三　禁治產
+<!-- loj:item number=3 display-length=1 -->
+三禁治產
 <!-- loj:end-item -->
-<!-- loj:item number=4 -->
-四　監視
+<!-- loj:item number=4 display-length=1 -->
+四監視
 <!-- loj:end-item -->
-<!-- loj:item number=5 -->
-五　罰金
+<!-- loj:item number=5 display-length=1 -->
+五罰金
 <!-- loj:end-item -->
-<!-- loj:item number=6 -->
-六　沒收
+<!-- loj:item number=6 display-length=1 -->
+六沒收
 <!-- loj:end-item -->
 <!-- loj:end-paragraph -->
 #### 第十一條
@@ -332,32 +332,32 @@
 #### 第三十一條
 <!-- loj:paragraph number=1 -->
 剝奪公權ハ左ノ權ヲ剝奪ス
-<!-- loj:item number=1 -->
-一　國民ノ特權
+<!-- loj:item number=1 display-length=1 -->
+一國民ノ特權
 <!-- loj:end-item -->
-<!-- loj:item number=2 -->
-二　官吏ト爲ルノ權
+<!-- loj:item number=2 display-length=1 -->
+二官吏ト爲ルノ權
 <!-- loj:end-item -->
-<!-- loj:item number=3 -->
-三　勳章年金位記貴號恩給ヲ有スルノ權
+<!-- loj:item number=3 display-length=1 -->
+三勳章年金位記貴號恩給ヲ有スルノ權
 <!-- loj:end-item -->
-<!-- loj:item number=4 -->
-四　外國ノ勳章ヲ佩用スルノ權
+<!-- loj:item number=4 display-length=1 -->
+四外國ノ勳章ヲ佩用スルノ權
 <!-- loj:end-item -->
-<!-- loj:item number=5 -->
-五　兵籍ニ入ルノ權
+<!-- loj:item number=5 display-length=1 -->
+五兵籍ニ入ルノ權
 <!-- loj:end-item -->
-<!-- loj:item number=6 -->
-六　裁判所ニ於テ證人ト爲ルノ權但單ニ事實ヲ陳述スルハ此限ニ在ラス
+<!-- loj:item number=6 display-length=1 -->
+六裁判所ニ於テ證人ト爲ルノ權但單ニ事實ヲ陳述スルハ此限ニ在ラス
 <!-- loj:end-item -->
-<!-- loj:item number=7 -->
-七　後見人ト爲ルノ權但親屬ノ許可ヲ得テ子孫ノ爲メニスルハ此限ニ在ラス
+<!-- loj:item number=7 display-length=1 -->
+七後見人ト爲ルノ權但親屬ノ許可ヲ得テ子孫ノ爲メニスルハ此限ニ在ラス
 <!-- loj:end-item -->
-<!-- loj:item number=8 -->
-八　分散者ノ管財人ト爲リ又ハ會社及ヒ共有財產ヲ管理スルノ權
+<!-- loj:item number=8 display-length=1 -->
+八分散者ノ管財人ト爲リ又ハ會社及ヒ共有財產ヲ管理スルノ權
 <!-- loj:end-item -->
-<!-- loj:item number=9 -->
-九　學校長及ヒ敎師學監ト爲ルノ權
+<!-- loj:item number=9 display-length=1 -->
+九學校長及ヒ敎師學監ト爲ルノ權
 <!-- loj:end-item -->
 <!-- loj:end-paragraph -->
 #### 第三十二條
@@ -413,14 +413,14 @@
 #### 第四十三條
 <!-- loj:paragraph number=1 -->
 左ニ記載シタル物件ハ宣告シテ官ニ沒收ス但法律規則ニ於テ別ニ沒收ノ例ヲ定メタル者ハ各其法律規則ニ從フ
-<!-- loj:item number=1 -->
-一　法律ニ於テ禁制シタル物件
+<!-- loj:item number=1 display-length=1 -->
+一法律ニ於テ禁制シタル物件
 <!-- loj:end-item -->
-<!-- loj:item number=2 -->
-二　犯罪ノ用ニ供シタル物件
+<!-- loj:item number=2 display-length=1 -->
+二犯罪ノ用ニ供シタル物件
 <!-- loj:end-item -->
-<!-- loj:item number=3 -->
-三　犯罪ニ因テ得タル物件
+<!-- loj:item number=3 display-length=1 -->
+三犯罪ニ因テ得タル物件
 <!-- loj:end-item -->
 <!-- loj:end-paragraph -->
 #### 第四十四條
@@ -459,14 +459,14 @@
 #### 第五十一條
 <!-- loj:paragraph number=1 -->
 刑期ハ刑名宣告ノ日ヨリ起算ス若シ上訴ヲ爲シタル者ハ左ノ例ニ從フ
-<!-- loj:item number=1 -->
-一　犯人自ラ上訴シテ其上訴正當ナル時ハ前判宣告ノ日ヨリ起算ス若シ其上訴不當ナル時ハ後判宣告ノ日ヨリ起算ス
+<!-- loj:item number=1 display-length=1 -->
+一犯人自ラ上訴シテ其上訴正當ナル時ハ前判宣告ノ日ヨリ起算ス若シ其上訴不當ナル時ハ後判宣告ノ日ヨリ起算ス
 <!-- loj:end-item -->
-<!-- loj:item number=2 -->
-二　檢察官ノ上訴ニ係ル者ハ其上訴正當ナルト否トヲ分タス前判宣告ノ日ヨリ起算ス
+<!-- loj:item number=2 display-length=1 -->
+二檢察官ノ上訴ニ係ル者ハ其上訴正當ナルト否トヲ分タス前判宣告ノ日ヨリ起算ス
 <!-- loj:end-item -->
-<!-- loj:item number=3 -->
-三　上訴中保釋ヲ得又ハ責付セラレタル者ハ其日數ヲ刑期ニ算入スルヿヲ得ス
+<!-- loj:item number=3 display-length=1 -->
+三上訴中保釋ヲ得又ハ責付セラレタル者ハ其日數ヲ刑期ニ算入スルヿヲ得ス
 <!-- loj:end-item -->
 <!-- loj:end-paragraph -->
 #### 第五十二條
@@ -508,26 +508,26 @@
 #### 第五十九條
 <!-- loj:paragraph number=1 -->
 主刑ハ左ノ年限ニ從テ期滿免除ヲ得
-<!-- loj:item number=1 -->
-一　死刑ハ三十年
+<!-- loj:item number=1 display-length=1 -->
+一死刑ハ三十年
 <!-- loj:end-item -->
-<!-- loj:item number=2 -->
-二　無期徒流刑ハ二十五年
+<!-- loj:item number=2 display-length=1 -->
+二無期徒流刑ハ二十五年
 <!-- loj:end-item -->
-<!-- loj:item number=3 -->
-三　有期徒流刑ハ二十年
+<!-- loj:item number=3 display-length=1 -->
+三有期徒流刑ハ二十年
 <!-- loj:end-item -->
-<!-- loj:item number=4 -->
-四　重懲役重禁獄ハ十五年
+<!-- loj:item number=4 display-length=1 -->
+四重懲役重禁獄ハ十五年
 <!-- loj:end-item -->
-<!-- loj:item number=5 -->
-五　輕懲役輕禁獄ハ十年
+<!-- loj:item number=5 display-length=1 -->
+五輕懲役輕禁獄ハ十年
 <!-- loj:end-item -->
-<!-- loj:item number=6 -->
-六　禁錮罰金ハ七年
+<!-- loj:item number=6 display-length=1 -->
+六禁錮罰金ハ七年
 <!-- loj:end-item -->
-<!-- loj:item number=7 -->
-七　拘留科料ハ一年
+<!-- loj:item number=7 display-length=1 -->
+七拘留科料ハ一年
 <!-- loj:end-item -->
 <!-- loj:end-paragraph -->
 #### 第六十條
@@ -575,39 +575,39 @@
 #### 第六十七條
 <!-- loj:paragraph number=1 -->
 重罪ノ刑ハ左ノ等級ニ照シテ加減ス
-<!-- loj:item number=1 -->
-一　死刑
+<!-- loj:item number=1 display-length=1 -->
+一死刑
 <!-- loj:end-item -->
-<!-- loj:item number=2 -->
-二　無期徒刑
+<!-- loj:item number=2 display-length=1 -->
+二無期徒刑
 <!-- loj:end-item -->
-<!-- loj:item number=3 -->
-三　有期徒刑
+<!-- loj:item number=3 display-length=1 -->
+三有期徒刑
 <!-- loj:end-item -->
-<!-- loj:item number=4 -->
-四　重懲役
+<!-- loj:item number=4 display-length=1 -->
+四重懲役
 <!-- loj:end-item -->
-<!-- loj:item number=5 -->
-五　輕懲役
+<!-- loj:item number=5 display-length=1 -->
+五輕懲役
 <!-- loj:end-item -->
 <!-- loj:end-paragraph -->
 #### 第六十八條
 <!-- loj:paragraph number=1 -->
 國事ニ關スル重罪ノ刑ハ左ノ等級ニ照シテ加減ス
-<!-- loj:item number=1 -->
-一　死刑
+<!-- loj:item number=1 display-length=1 -->
+一死刑
 <!-- loj:end-item -->
-<!-- loj:item number=2 -->
-二　無期流刑
+<!-- loj:item number=2 display-length=1 -->
+二無期流刑
 <!-- loj:end-item -->
-<!-- loj:item number=3 -->
-三　有期流刑
+<!-- loj:item number=3 display-length=1 -->
+三有期流刑
 <!-- loj:end-item -->
-<!-- loj:item number=4 -->
-四　重禁獄
+<!-- loj:item number=4 display-length=1 -->
+四重禁獄
 <!-- loj:end-item -->
-<!-- loj:item number=5 -->
-五　輕禁獄
+<!-- loj:item number=5 display-length=1 -->
+五輕禁獄
 <!-- loj:end-item -->
 <!-- loj:end-paragraph -->
 #### 第六十九條
@@ -772,17 +772,17 @@
 #### 第九十九條
 <!-- loj:paragraph number=1 -->
 犯罪ノ情狀ニ因リ總則ニ照シ同時ニ本刑ヲ加重減輕ス可キ時ハ左ノ順序ニ從テ其刑名ヲ定ム但從犯及ヒ未遂犯罪ノ減等其他各本條ニ記載スル特別ノ加重減輕ハ其加減シタル者ヲ以テ本刑ト爲ス
-<!-- loj:item number=1 -->
-一　再犯加重
+<!-- loj:item number=1 display-length=1 -->
+一再犯加重
 <!-- loj:end-item -->
-<!-- loj:item number=2 -->
-二　宥恕減輕
+<!-- loj:item number=2 display-length=1 -->
+二宥恕減輕
 <!-- loj:end-item -->
-<!-- loj:item number=3 -->
-三　自首減輕
+<!-- loj:item number=3 display-length=1 -->
+三自首減輕
 <!-- loj:end-item -->
-<!-- loj:item number=4 -->
-四　酌量減輕
+<!-- loj:item number=4 display-length=1 -->
+四酌量減輕
 <!-- loj:end-item -->
 <!-- loj:end-paragraph -->
 ## 第七章　數罪倶發
@@ -832,11 +832,11 @@
 #### 第百八條
 <!-- loj:paragraph number=1 -->
 事ヲ指定シテ犯罪ヲ敎唆スルニ當リ犯人敎唆ニ乘シ其指定シタル以外ノ罪ヲ犯シ又ハ其現ニ行フ所ノ方法敎唆者ノ指示シタル所ト殊ナル時ハ左ノ例ニ照シテ敎唆者ヲ處斷ス
-<!-- loj:item number=1 -->
-一　所犯敎唆シタル罪ヨリ重キ時ハ止タ其指定シタル罪ニ從テ刑ヲ科ス
+<!-- loj:item number=1 display-length=1 -->
+一所犯敎唆シタル罪ヨリ重キ時ハ止タ其指定シタル罪ニ從テ刑ヲ科ス
 <!-- loj:end-item -->
-<!-- loj:item number=2 -->
-二　所犯敎唆シタル罪ヨリ輕キ時ハ現ニ行フ所ノ罪ニ從テ刑ヲ科ス
+<!-- loj:item number=2 display-length=1 -->
+二所犯敎唆シタル罪ヨリ輕キ時ハ現ニ行フ所ノ罪ニ從テ刑ヲ科ス
 <!-- loj:end-item -->
 <!-- loj:end-paragraph -->
 ### 第二節　從犯
@@ -874,35 +874,35 @@
 #### 第百十四條
 <!-- loj:paragraph number=1 -->
 此刑法ニ於テ親屬ト稱スルハ左ニ記載シタル者ヲ云フ
-<!-- loj:item number=1 -->
-一　祖父母父母夫妻
+<!-- loj:item number=1 display-length=1 -->
+一祖父母父母夫妻
 <!-- loj:end-item -->
-<!-- loj:item number=2 -->
-二　子孫及ヒ其配偶者
+<!-- loj:item number=2 display-length=1 -->
+二子孫及ヒ其配偶者
 <!-- loj:end-item -->
-<!-- loj:item number=3 -->
-三　兄弟姊妹及ヒ其配偶者
+<!-- loj:item number=3 display-length=1 -->
+三兄弟姊妹及ヒ其配偶者
 <!-- loj:end-item -->
-<!-- loj:item number=4 -->
-四　兄弟姊妹ノ子及ヒ其配偶者
+<!-- loj:item number=4 display-length=1 -->
+四兄弟姊妹ノ子及ヒ其配偶者
 <!-- loj:end-item -->
-<!-- loj:item number=5 -->
-五　父母ノ兄弟姊妹及ヒ其配偶者
+<!-- loj:item number=5 display-length=1 -->
+五父母ノ兄弟姊妹及ヒ其配偶者
 <!-- loj:end-item -->
-<!-- loj:item number=6 -->
-六　父母ノ兄弟姊妹ノ子
+<!-- loj:item number=6 display-length=1 -->
+六父母ノ兄弟姊妹ノ子
 <!-- loj:end-item -->
-<!-- loj:item number=7 -->
-七　配偶者ノ祖父母父母
+<!-- loj:item number=7 display-length=1 -->
+七配偶者ノ祖父母父母
 <!-- loj:end-item -->
-<!-- loj:item number=8 -->
-八　配偶者ノ兄弟姊妹及ヒ其配偶者
+<!-- loj:item number=8 display-length=1 -->
+八配偶者ノ兄弟姊妹及ヒ其配偶者
 <!-- loj:end-item -->
-<!-- loj:item number=9 -->
-九　配偶者ノ兄弟姊妹ノ子
+<!-- loj:item number=9 display-length=1 -->
+九配偶者ノ兄弟姊妹ノ子
 <!-- loj:end-item -->
-<!-- loj:item number=10 -->
-十　配偶者ノ父母ノ兄弟姊妹
+<!-- loj:item number=10 display-length=1 -->
+十配偶者ノ父母ノ兄弟姊妹
 <!-- loj:end-item -->
 <!-- loj:end-paragraph -->
 #### 第百十五條
@@ -942,17 +942,17 @@
 #### 第百二十一條
 <!-- loj:paragraph number=1 -->
 政府ヲ顚覆シ又ハ邦土ヲ僣竊シ其他朝憲ヲ紊亂スルヿヲ目的ト爲シ內亂ヲ起シタル者ハ左ノ區別ニ從テ處斷ス
-<!-- loj:item number=1 -->
-一　首魁及ヒ敎唆者ハ死刑ニ處ス
+<!-- loj:item number=1 display-length=1 -->
+一首魁及ヒ敎唆者ハ死刑ニ處ス
 <!-- loj:end-item -->
-<!-- loj:item number=2 -->
-二　羣衆ノ指揮ヲ爲シ其他樞要ノ職務ヲ爲シタル者ハ無期流刑ニ處シ其情輕キ者ハ有期流刑ニ處ス
+<!-- loj:item number=2 display-length=1 -->
+二羣衆ノ指揮ヲ爲シ其他樞要ノ職務ヲ爲シタル者ハ無期流刑ニ處シ其情輕キ者ハ有期流刑ニ處ス
 <!-- loj:end-item -->
-<!-- loj:item number=3 -->
-三　兵器金穀ヲ資給シ又ハ諸般ノ職務ヲ爲シタル者ハ重禁獄ニ處シ其情輕キ者ハ輕禁獄ニ處ス
+<!-- loj:item number=3 display-length=1 -->
+三兵器金穀ヲ資給シ又ハ諸般ノ職務ヲ爲シタル者ハ重禁獄ニ處シ其情輕キ者ハ輕禁獄ニ處ス
 <!-- loj:end-item -->
-<!-- loj:item number=4 -->
-四　敎唆ニ乘シテ附和隨行シ又ハ指揮ヲ受ケテ雜役ニ供シタル者ハ二年以上五年以下ノ輕禁錮ニ處ス
+<!-- loj:item number=4 display-length=1 -->
+四敎唆ニ乘シテ附和隨行シ又ハ指揮ヲ受ケテ雜役ニ供シタル者ハ二年以上五年以下ノ輕禁錮ニ處ス
 <!-- loj:end-item -->
 <!-- loj:end-paragraph -->
 #### 第百二十二條
@@ -1199,17 +1199,17 @@
 <!-- loj:end-paragraph -->
 <!-- loj:paragraph number=2 numbering=implicit -->
 若シ左ニ記載シタル所爲アル時ハ一等ヲ加フ
-<!-- loj:item number=1 -->
-一　門戶牆壁ヲ踰越損壞シ又ハ鎖鑰ヲ開キテ入リタル時
+<!-- loj:item number=1 display-length=1 -->
+一門戶牆壁ヲ踰越損壞シ又ハ鎖鑰ヲ開キテ入リタル時
 <!-- loj:end-item -->
-<!-- loj:item number=2 -->
-二　兇器其他犯罪ノ用ニ供ス可キ物品ヲ携帶シテ入リタル時
+<!-- loj:item number=2 display-length=1 -->
+二兇器其他犯罪ノ用ニ供ス可キ物品ヲ携帶シテ入リタル時
 <!-- loj:end-item -->
-<!-- loj:item number=3 -->
-三　暴行ヲ爲シテ入リタル時
+<!-- loj:item number=3 display-length=1 -->
+三暴行ヲ爲シテ入リタル時
 <!-- loj:end-item -->
-<!-- loj:item number=4 -->
-四　二人以上ニテ入リタル時
+<!-- loj:item number=4 display-length=1 -->
+四二人以上ニテ入リタル時
 <!-- loj:end-item -->
 <!-- loj:end-paragraph -->
 #### 第百七十二條
@@ -1474,14 +1474,14 @@
 #### 第二百十八條
 <!-- loj:paragraph number=1 -->
 刑事ニ關スル證人トシテ裁判所ニ呼出サレタル者被告人ヲ曲庇スル爲メ事實ヲ掩蔽シテ僞證ヲ爲シタル時ハ左ノ例ニ照シテ處斷ス
-<!-- loj:item number=1 -->
-一　重罪ヲ曲庇スル爲メ僞證シタル者ハ二月以上二年以下ノ重禁錮ニ處シ四圓以上四十圓以下ノ罰金ヲ附加ス
+<!-- loj:item number=1 display-length=1 -->
+一重罪ヲ曲庇スル爲メ僞證シタル者ハ二月以上二年以下ノ重禁錮ニ處シ四圓以上四十圓以下ノ罰金ヲ附加ス
 <!-- loj:end-item -->
-<!-- loj:item number=2 -->
-二　輕罪ヲ曲庇スル爲メ僞證シタル者ハ一月以上一年以下ノ重禁錮ニ處シ二圓以上二十圓以下ノ罰金ヲ附加ス
+<!-- loj:item number=2 display-length=1 -->
+二輕罪ヲ曲庇スル爲メ僞證シタル者ハ一月以上一年以下ノ重禁錮ニ處シ二圓以上二十圓以下ノ罰金ヲ附加ス
 <!-- loj:end-item -->
-<!-- loj:item number=3 -->
-三　違警罪ヲ曲庇スル爲メ僞證シタル者ハ違警罪ノ本條ニ依テ處斷ス
+<!-- loj:item number=3 display-length=1 -->
+三違警罪ヲ曲庇スル爲メ僞證シタル者ハ違警罪ノ本條ニ依テ處斷ス
 <!-- loj:end-item -->
 <!-- loj:end-paragraph -->
 #### 第二百十九條
@@ -1491,14 +1491,14 @@
 #### 第二百二十條
 <!-- loj:paragraph number=1 -->
 被告人ヲ陷害スル爲メ僞證ヲ爲シタル者ハ左ノ例ニ照シテ處斷ス
-<!-- loj:item number=1 -->
-一　重罪ニ陷ラシムル爲メ僞證シタル者ハ二年以上五年以下ノ重禁錮ニ處シ十圓以上五十圓以下ノ罰金ヲ附加ス
+<!-- loj:item number=1 display-length=1 -->
+一重罪ニ陷ラシムル爲メ僞證シタル者ハ二年以上五年以下ノ重禁錮ニ處シ十圓以上五十圓以下ノ罰金ヲ附加ス
 <!-- loj:end-item -->
-<!-- loj:item number=2 -->
-二　輕罪ニ陷ラシムル爲メ僞證シタル者ハ六月以上二年以下ノ重禁錮ニ處シ四圓以上四十圓以下ノ罰金ヲ附加ス
+<!-- loj:item number=2 display-length=1 -->
+二輕罪ニ陷ラシムル爲メ僞證シタル者ハ六月以上二年以下ノ重禁錮ニ處シ四圓以上四十圓以下ノ罰金ヲ附加ス
 <!-- loj:end-item -->
-<!-- loj:item number=3 -->
-三　違警罪ニ陷ラシムル爲メ僞證シタル者ハ一月以上三月以下ノ重禁錮ニ處シ二圓以上十圓以下ノ罰金ヲ附加ス
+<!-- loj:item number=3 display-length=1 -->
+三違警罪ニ陷ラシムル爲メ僞證シタル者ハ一月以上三月以下ノ重禁錮ニ處シ二圓以上十圓以下ノ罰金ヲ附加ス
 <!-- loj:end-item -->
 <!-- loj:end-paragraph -->
 #### 第二百二十一條
@@ -1962,14 +1962,14 @@
 #### 第三百十五條
 <!-- loj:paragraph number=1 -->
 左ノ諸件ニ於テ已ムヿヲ得サルニ出テ人ヲ殺傷シタル者ハ其罪ヲ論セス
-<!-- loj:item number=1 -->
-一　財產ニ對シ放火其他暴行ヲ爲ス者ヲ防止スルニ出タル時
+<!-- loj:item number=1 display-length=1 -->
+一財產ニ對シ放火其他暴行ヲ爲ス者ヲ防止スルニ出タル時
 <!-- loj:end-item -->
-<!-- loj:item number=2 -->
-二　盜犯ヲ防止シ又ハ盜贓ヲ取還スルニ出タル時
+<!-- loj:item number=2 display-length=1 -->
+二盜犯ヲ防止シ又ハ盜贓ヲ取還スルニ出タル時
 <!-- loj:end-item -->
-<!-- loj:item number=3 -->
-三　夜間故ナク人ノ住居シタル邸宅ニ入リ若クハ門戶牆壁ヲ踰越損壞スル者ヲ防止スルニ出タル時
+<!-- loj:item number=3 display-length=1 -->
+三夜間故ナク人ノ住居シタル邸宅ニ入リ若クハ門戶牆壁ヲ踰越損壞スル者ヲ防止スルニ出タル時
 <!-- loj:end-item -->
 <!-- loj:end-paragraph -->
 #### 第三百十六條
@@ -2164,11 +2164,11 @@
 #### 第三百五十八條
 <!-- loj:paragraph number=1 -->
 惡事醜行ヲ摘發シテ人ヲ誹毀シタル者ハ事實ノ有無ヲ問ハス左ノ例ニ照シテ處斷ス
-<!-- loj:item number=1 -->
-一　公然ノ演說ヲ以テ人ヲ誹毀シタル者ハ十一日以上三月以下ノ重禁錮ニ處シ三圓以上三十圓以下ノ罰金ヲ附加ス
+<!-- loj:item number=1 display-length=1 -->
+一公然ノ演說ヲ以テ人ヲ誹毀シタル者ハ十一日以上三月以下ノ重禁錮ニ處シ三圓以上三十圓以下ノ罰金ヲ附加ス
 <!-- loj:end-item -->
-<!-- loj:item number=2 -->
-二　書類畫圖ヲ公布シ又ハ雜劇偶像ヲ作爲シテ人ヲ誹毀シタル者ハ十五日以上六月以下ノ重禁錮ニ處シ五圓以上五十圓以下ノ罰金ヲ附加ス
+<!-- loj:item number=2 display-length=1 -->
+二書類畫圖ヲ公布シ又ハ雜劇偶像ヲ作爲シテ人ヲ誹毀シタル者ハ十五日以上六月以下ノ重禁錮ニ處シ五圓以上五十圓以下ノ罰金ヲ附加ス
 <!-- loj:end-item -->
 <!-- loj:end-paragraph -->
 #### 第三百五十九條
@@ -2267,11 +2267,11 @@
 #### 第三百七十九條
 <!-- loj:paragraph number=1 -->
 强盜左ニ記載シタル情狀アル者ハ一個每ニ一等ヲ加フ
-<!-- loj:item number=1 -->
-一　二人以上共ニ犯シタル時
+<!-- loj:item number=1 display-length=1 -->
+一二人以上共ニ犯シタル時
 <!-- loj:end-item -->
-<!-- loj:item number=2 -->
-二　兇器ヲ携帶シテ犯シタル時
+<!-- loj:item number=2 display-length=1 -->
+二兇器ヲ携帶シテ犯シタル時
 <!-- loj:end-item -->
 <!-- loj:end-paragraph -->
 #### 第三百八十條
@@ -2307,7 +2307,8 @@
 <!-- loj:paragraph number=1 -->
 此節ニ記載シタル罪ヲ犯シタル者第三百七十七條ニ揭ケタル親屬ニ係ル時ハ其罪ヲ論セス
 <!-- loj:end-paragraph -->
-### 第四節　家資分散ニ關スル罪
+<!-- loj:heading kind=section number=4 -->
+### 節四節　家資分散ニ關スル罪
 #### 第三百八十八條
 <!-- loj:paragraph number=1 numbering=implicit -->
 家資分散ノ際其財產ヲ藏匿脫漏シ又ハ虛僞ノ負債ヲ增加シタル者ハ二月以上四年以下ノ重禁錮ニ處ス
@@ -2484,234 +2485,234 @@
 #### 第四百二十五條
 <!-- loj:paragraph number=1 -->
 左ノ諸件ヲ犯シタル者ハ三日以上十日以下ノ抅留ニ處シ又ハ一圓以上一圓九十五錢以下ノ科料ニ處ス
-<!-- loj:item number=1 -->
-一　規則ヲ遵守セスシテ火藥其他破裂ス可キ物品ヲ市街ニ運搬シタル者
+<!-- loj:item number=1 display-length=1 -->
+一規則ヲ遵守セスシテ火藥其他破裂ス可キ物品ヲ市街ニ運搬シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=2 -->
-二　規則ヲ遵守セスシテ火藥其他破裂ス可キ物品又ハ自ラ火ヲ發ス可キ物品ヲ貯藏シタル者
+<!-- loj:item number=2 display-length=1 -->
+二規則ヲ遵守セスシテ火藥其他破裂ス可キ物品又ハ自ラ火ヲ發ス可キ物品ヲ貯藏シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=3 -->
-三　官許ヲ得スシテ烟火ヲ製造シ又ハ販賣シタル者
+<!-- loj:item number=3 display-length=1 -->
+三官許ヲ得スシテ烟火ヲ製造シ又ハ販賣シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=4 -->
-四　人家稠密ノ場所ニ於テ濫リニ烟火其他火器ヲ玩ヒタル者
+<!-- loj:item number=4 display-length=1 -->
+四人家稠密ノ場所ニ於テ濫リニ烟火其他火器ヲ玩ヒタル者
 <!-- loj:end-item -->
-<!-- loj:item number=5 -->
-五　蒸氣器械其他烟筒火竈ヲ建造修理シ及ヒ掃除スル規則ニ違背シタル者
+<!-- loj:item number=5 display-length=1 -->
+五蒸氣器械其他烟筒火竈ヲ建造修理シ及ヒ掃除スル規則ニ違背シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=6 -->
-六　官署ノ督促ヲ受ケテ崩壞セントスル家屋牆壁ノ修理ヲ爲サヽル者
+<!-- loj:item number=6 display-length=1 -->
+六官署ノ督促ヲ受ケテ崩壞セントスル家屋牆壁ノ修理ヲ爲サヽル者
 <!-- loj:end-item -->
-<!-- loj:item number=7 -->
-七　官許ヲ得スシテ死屍ヲ解剖シタル者
+<!-- loj:item number=7 display-length=1 -->
+七官許ヲ得スシテ死屍ヲ解剖シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=8 -->
-八　自己ノ所有地內ニ死屍アルヿヲ知テ官署ニ申告セス又ハ他所ニ移シタル者
+<!-- loj:item number=8 display-length=1 -->
+八自己ノ所有地內ニ死屍アルヿヲ知テ官署ニ申告セス又ハ他所ニ移シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=9 -->
-九　人ヲ毆打シテ創傷疾病ニ至ラサル者
+<!-- loj:item number=9 display-length=1 -->
+九人ヲ毆打シテ創傷疾病ニ至ラサル者
 <!-- loj:end-item -->
-<!-- loj:item number=10 -->
-十　密ニ賣淫ヲ爲シ又ハ其媒合容止ヲ爲シタル者
+<!-- loj:item number=10 display-length=1 -->
+十密ニ賣淫ヲ爲シ又ハ其媒合容止ヲ爲シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=11 -->
-十一　人ノ住居セサル家屋內ニ潛伏シタル者
+<!-- loj:item number=11 display-length=2 -->
+十一人ノ住居セサル家屋內ニ潛伏シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=12 -->
-十二　定リタル住居ナク平常營生ノ產業ナクシテ諸方ニ徘徊スル者
+<!-- loj:item number=12 display-length=2 -->
+十二定リタル住居ナク平常營生ノ產業ナクシテ諸方ニ徘徊スル者
 <!-- loj:end-item -->
-<!-- loj:item number=13 -->
-十三　官許ノ墓地外ニ於テ私ニ埋葬シタル者
+<!-- loj:item number=13 display-length=2 -->
+十三官許ノ墓地外ニ於テ私ニ埋葬シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=14 -->
-十四　違警罪ノ犯人ヲ曲庇スル爲メ僞證シタル者但被告人僞證ノ爲メ刑ヲ免カレタル時ハ第二百十九條ノ例ニ從フ
+<!-- loj:item number=14 display-length=2 -->
+十四違警罪ノ犯人ヲ曲庇スル爲メ僞證シタル者但被告人僞證ノ爲メ刑ヲ免カレタル時ハ第二百十九條ノ例ニ從フ
 <!-- loj:end-item -->
 <!-- loj:end-paragraph -->
 #### 第四百二十六條
 <!-- loj:paragraph number=1 -->
 左ノ諸件ヲ犯シタル者ハ二日以上五日以下ノ抅留ニ處シ又ハ五十錢以上一圓五十錢以下ノ科料ニ處ス
-<!-- loj:item number=1 -->
-一　人家ノ近傍又ハ山林田野ニ於テ濫リニ火ヲ焚ク者
+<!-- loj:item number=1 display-length=1 -->
+一人家ノ近傍又ハ山林田野ニ於テ濫リニ火ヲ焚ク者
 <!-- loj:end-item -->
-<!-- loj:item number=2 -->
-二　水火其他ノ變ニ際シ官吏ヨリ防禦ス可キノ求メヲ受ケ傍觀シテ之ヲ肯セサル者
+<!-- loj:item number=2 display-length=1 -->
+二水火其他ノ變ニ際シ官吏ヨリ防禦ス可キノ求メヲ受ケ傍觀シテ之ヲ肯セサル者
 <!-- loj:end-item -->
-<!-- loj:item number=3 -->
-三　不熟ノ菓物又ハ腐敗シタル飮食物ヲ販賣シタル者
+<!-- loj:item number=3 display-length=1 -->
+三不熟ノ菓物又ハ腐敗シタル飮食物ヲ販賣シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=4 -->
-四　健康ヲ保護スル爲メ設ケタル規則又ハ傳染病豫防規則ニ違背シタル者
+<!-- loj:item number=4 display-length=1 -->
+四健康ヲ保護スル爲メ設ケタル規則又ハ傳染病豫防規則ニ違背シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=5 -->
-五　人ノ通行ス可キ場所ニアル危險ノ井溝其他凹所ニ蓋又ハ防圍ヲ爲サヽル者
+<!-- loj:item number=5 display-length=1 -->
+五人ノ通行ス可キ場所ニアル危險ノ井溝其他凹所ニ蓋又ハ防圍ヲ爲サヽル者
 <!-- loj:end-item -->
-<!-- loj:item number=6 -->
-六　路上ニ於テ犬其他ノ獸類ヲ嗾シ又ハ驚逸セシメタル者
+<!-- loj:item number=6 display-length=1 -->
+六路上ニ於テ犬其他ノ獸類ヲ嗾シ又ハ驚逸セシメタル者
 <!-- loj:end-item -->
-<!-- loj:item number=7 -->
-七　發狂人ノ看守ヲ怠リ路上ニ徘徊セシメタル者
+<!-- loj:item number=7 display-length=1 -->
+七發狂人ノ看守ヲ怠リ路上ニ徘徊セシメタル者
 <!-- loj:end-item -->
-<!-- loj:item number=8 -->
-八　狂犬猛獸等ノ繫鎖ヲ怠リ路上ニ放チタル者
+<!-- loj:item number=8 display-length=1 -->
+八狂犬猛獸等ノ繫鎖ヲ怠リ路上ニ放チタル者
 <!-- loj:end-item -->
-<!-- loj:item number=9 -->
-九　變死人ノ檢視ヲ受ケスシテ埋葬シタル者
+<!-- loj:item number=9 display-length=1 -->
+九變死人ノ檢視ヲ受ケスシテ埋葬シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=10 -->
-十　墓碑及ヒ路上ノ神佛ヲ毀損シ又ハ汚瀆シタル者
+<!-- loj:item number=10 display-length=1 -->
+十墓碑及ヒ路上ノ神佛ヲ毀損シ又ハ汚瀆シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=11 -->
-十一　神祠佛堂其他公ノ建造物ヲ汚損シタル者
+<!-- loj:item number=11 display-length=2 -->
+十一神祠佛堂其他公ノ建造物ヲ汚損シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=12 -->
-十二　公然人ヲ罵詈嘲弄シタル者但訴ヲ待テ其罪ヲ論ス
+<!-- loj:item number=12 display-length=2 -->
+十二公然人ヲ罵詈嘲弄シタル者但訴ヲ待テ其罪ヲ論ス
 <!-- loj:end-item -->
 <!-- loj:end-paragraph -->
 #### 第四百二十七條
 <!-- loj:paragraph number=1 -->
 左ノ諸件ヲ犯シタル者ハ一日以上三日以下ノ抅留ニ處シ又ハ二十錢以上一圓二十五錢以下ノ科料ニ處ス
-<!-- loj:item number=1 -->
-一　濫リニ車馬ヲ疾驅シテ行人ノ妨害ヲ爲シタル者
+<!-- loj:item number=1 display-length=1 -->
+一濫リニ車馬ヲ疾驅シテ行人ノ妨害ヲ爲シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=2 -->
-二　制止ヲ肯セスシテ人ノ羣集シタル場所ニ車馬ヲ牽キタル者
+<!-- loj:item number=2 display-length=1 -->
+二制止ヲ肯セスシテ人ノ羣集シタル場所ニ車馬ヲ牽キタル者
 <!-- loj:end-item -->
-<!-- loj:item number=3 -->
-三　夜中燈火ナクシテ車馬ヲ疾驅スル者
+<!-- loj:item number=3 display-length=1 -->
+三夜中燈火ナクシテ車馬ヲ疾驅スル者
 <!-- loj:end-item -->
-<!-- loj:item number=4 -->
-四　木石等ヲ道路ニ堆積シテ防圍ヲ設ケス又ハ標識ノ點燈ヲ怠リタル者
+<!-- loj:item number=4 display-length=1 -->
+四木石等ヲ道路ニ堆積シテ防圍ヲ設ケス又ハ標識ノ點燈ヲ怠リタル者
 <!-- loj:end-item -->
-<!-- loj:item number=5 -->
-五　瓦礫ヲ道路家屋園囿ニ投擲シタル者
+<!-- loj:item number=5 display-length=1 -->
+五瓦礫ヲ道路家屋園囿ニ投擲シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=6 -->
-六　禽獸ノ死屍ヲ道路ニ棄擲シ又ハ取除カサル者
+<!-- loj:item number=6 display-length=1 -->
+六禽獸ノ死屍ヲ道路ニ棄擲シ又ハ取除カサル者
 <!-- loj:end-item -->
-<!-- loj:item number=7 -->
-七　汚穢物ヲ道路家屋園囿ニ投擲シタル者
+<!-- loj:item number=7 display-length=1 -->
+七汚穢物ヲ道路家屋園囿ニ投擲シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=8 -->
-八　警察ノ規則ニ違背シテ工商ノ業ヲ爲シタル者
+<!-- loj:item number=8 display-length=1 -->
+八警察ノ規則ニ違背シテ工商ノ業ヲ爲シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=9 -->
-九　醫師穩婆事故ナクシテ急病人ノ招キニ應セサル者
+<!-- loj:item number=9 display-length=1 -->
+九醫師穩婆事故ナクシテ急病人ノ招キニ應セサル者
 <!-- loj:end-item -->
-<!-- loj:item number=10 -->
-十　死亡ノ申告ヲ爲サスシテ埋葬シタル者
+<!-- loj:item number=10 display-length=1 -->
+十死亡ノ申告ヲ爲サスシテ埋葬シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=11 -->
-十一　流言浮說ヲ爲シテ人ヲ誑惑シタル者
+<!-- loj:item number=11 display-length=2 -->
+十一流言浮說ヲ爲シテ人ヲ誑惑シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=12 -->
-十二　妄ニ吉凶禍福ヲ說キ又ハ祈禱符咒等ヲ爲シ人ヲ惑ハシテ利ヲ圖ル者
+<!-- loj:item number=12 display-length=2 -->
+十二妄ニ吉凶禍福ヲ說キ又ハ祈禱符咒等ヲ爲シ人ヲ惑ハシテ利ヲ圖ル者
 <!-- loj:end-item -->
-<!-- loj:item number=13 -->
-十三　私有地外ヘ濫リニ家屋牆壁ヲ設ケ又ハ軒楹ヲ出シタル者
+<!-- loj:item number=13 display-length=2 -->
+十三私有地外ヘ濫リニ家屋牆壁ヲ設ケ又ハ軒楹ヲ出シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=14 -->
-十四　官許ヲ得スシテ路傍又ハ河岸ニ床店等ヲ開キタル者
+<!-- loj:item number=14 display-length=2 -->
+十四官許ヲ得スシテ路傍又ハ河岸ニ床店等ヲ開キタル者
 <!-- loj:end-item -->
-<!-- loj:item number=15 -->
-十五　路上ノ植木市街ノ常燈及ヒ厠場等ヲ毀損シタル者
+<!-- loj:item number=15 display-length=2 -->
+十五路上ノ植木市街ノ常燈及ヒ厠場等ヲ毀損シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=16 -->
-十六　道路橋梁其他ノ場所ニ榜示シタル通行禁止及ヒ指道標ノ類ヲ毀棄汚損シタル者
+<!-- loj:item number=16 display-length=2 -->
+十六道路橋梁其他ノ場所ニ榜示シタル通行禁止及ヒ指道標ノ類ヲ毀棄汚損シタル者
 <!-- loj:end-item -->
 <!-- loj:end-paragraph -->
 #### 第四百二十八條
 <!-- loj:paragraph number=1 -->
 左ノ諸件ヲ犯シタル者ハ一日ノ抅留ニ處シ又ハ十錢以上一圓以下ノ科料ニ處ス
-<!-- loj:item number=1 -->
-一　官署ヨリ價額ヲ定メタル物品ヲ定價以上ニ販賣シタル者
+<!-- loj:item number=1 display-length=1 -->
+一官署ヨリ價額ヲ定メタル物品ヲ定價以上ニ販賣シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=2 -->
-二　渡船橋梁其他ノ場所ニ於テ定價以上ノ通行錢ヲ取リ又ハ故ナク通行ヲ妨ケタル者
+<!-- loj:item number=2 display-length=1 -->
+二渡船橋梁其他ノ場所ニ於テ定價以上ノ通行錢ヲ取リ又ハ故ナク通行ヲ妨ケタル者
 <!-- loj:end-item -->
-<!-- loj:item number=3 -->
-三　渡船橋梁其他通行錢ヲ拂フ可キ場所ニ於テ其定價ヲ出サスシテ通行シタル者
+<!-- loj:item number=3 display-length=1 -->
+三渡船橋梁其他通行錢ヲ拂フ可キ場所ニ於テ其定價ヲ出サスシテ通行シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=4 -->
-四　路上ニ於テ賭博ニ類スル商業ヲ爲シタル者
+<!-- loj:item number=4 display-length=1 -->
+四路上ニ於テ賭博ニ類スル商業ヲ爲シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=5 -->
-五　官許ヲ得スシテ劇場其他觀物場ヲ開キ及ヒ其規則ニ違背シタル者
+<!-- loj:item number=5 display-length=1 -->
+五官許ヲ得スシテ劇場其他觀物場ヲ開キ及ヒ其規則ニ違背シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=6 -->
-六　溝渠下水ヲ毀損シ又ハ官署ノ督促ヲ受ケテ溝渠下水ヲ浚ハサル者
+<!-- loj:item number=6 display-length=1 -->
+六溝渠下水ヲ毀損シ又ハ官署ノ督促ヲ受ケテ溝渠下水ヲ浚ハサル者
 <!-- loj:end-item -->
-<!-- loj:item number=7 -->
-七　制止ヲ肯セスシテ路傍ニ食物其他ノ商品ヲ羅列シタル者
+<!-- loj:item number=7 display-length=1 -->
+七制止ヲ肯セスシテ路傍ニ食物其他ノ商品ヲ羅列シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=8 -->
-八　官許ヲ得スシテ獸類ヲ官有地ニ放チ又ハ牧畜シタル者
+<!-- loj:item number=8 display-length=1 -->
+八官許ヲ得スシテ獸類ヲ官有地ニ放チ又ハ牧畜シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=9 -->
-九　身體ニ刺文ヲ爲シ及ヒ之ヲ業トスル者
+<!-- loj:item number=9 display-length=1 -->
+九身體ニ刺文ヲ爲シ及ヒ之ヲ業トスル者
 <!-- loj:end-item -->
-<!-- loj:item number=10 -->
-十　他人ノ繫キタル牛馬其他ノ獸類ヲ解放シタル者
+<!-- loj:item number=10 display-length=1 -->
+十他人ノ繫キタル牛馬其他ノ獸類ヲ解放シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=11 -->
-十一　他人ノ繫キタル舟筏ヲ解放シタル者
+<!-- loj:item number=11 display-length=2 -->
+十一他人ノ繫キタル舟筏ヲ解放シタル者
 <!-- loj:end-item -->
 <!-- loj:end-paragraph -->
 #### 第四百二十九條
 <!-- loj:paragraph number=1 -->
 左ノ諸件ヲ犯シタル者ハ五錢以上五十錢以下ノ科料ニ處ス
-<!-- loj:item number=1 -->
-一　橋梁又ハ堤防ノ害ト爲ル可キ場所ニ舟筏ヲ繫キタル者
+<!-- loj:item number=1 display-length=1 -->
+一橋梁又ハ堤防ノ害ト爲ル可キ場所ニ舟筏ヲ繫キタル者
 <!-- loj:end-item -->
-<!-- loj:item number=2 -->
-二　牛馬諸車其他物件ヲ道路ニ橫タヘ又ハ木石薪炭等ヲ堆積シテ行人ノ妨害ヲ爲シタル者
+<!-- loj:item number=2 display-length=1 -->
+二牛馬諸車其他物件ヲ道路ニ橫タヘ又ハ木石薪炭等ヲ堆積シテ行人ノ妨害ヲ爲シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=3 -->
-三　車馬ヲ竝ヘ牽テ行人ノ妨害ヲ爲シタル者
+<!-- loj:item number=3 display-length=1 -->
+三車馬ヲ竝ヘ牽テ行人ノ妨害ヲ爲シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=4 -->
-四　水路ニ於テ舟ヲ竝ヘ通船ノ妨害ヲ爲シタル者
+<!-- loj:item number=4 display-length=1 -->
+四水路ニ於テ舟ヲ竝ヘ通船ノ妨害ヲ爲シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=5 -->
-五　氷雪塵芥等ヲ路上ニ投棄シタル者
+<!-- loj:item number=5 display-length=1 -->
+五氷雪塵芥等ヲ路上ニ投棄シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=6 -->
-六　官署ノ督促ヲ受ケテ道路ノ掃除ヲ爲サヽル者
+<!-- loj:item number=6 display-length=1 -->
+六官署ノ督促ヲ受ケテ道路ノ掃除ヲ爲サヽル者
 <!-- loj:end-item -->
-<!-- loj:item number=7 -->
-七　制止ヲ肯セスシテ路上ニ遊戲ヲ爲シ行人ノ妨害ヲ爲シタル者
+<!-- loj:item number=7 display-length=1 -->
+七制止ヲ肯セスシテ路上ニ遊戲ヲ爲シ行人ノ妨害ヲ爲シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=8 -->
-八　牛馬ヲ牽キ又ハ繫クコトヲ忽カセニシテ行人ノ妨害ヲ爲シタル者
+<!-- loj:item number=8 display-length=1 -->
+八牛馬ヲ牽キ又ハ繫クコトヲ忽カセニシテ行人ノ妨害ヲ爲シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=9 -->
-九　出入ヲ禁止シタル場所ニ濫リニ出入シタル者
+<!-- loj:item number=9 display-length=1 -->
+九出入ヲ禁止シタル場所ニ濫リニ出入シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=10 -->
-十　通行禁止ノ榜示ヲ犯シテ通行シタル者
+<!-- loj:item number=10 display-length=1 -->
+十通行禁止ノ榜示ヲ犯シテ通行シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=11 -->
-十一　道路ニ於テ放歌高聲ヲ發シテ制止ヲ肯セサル者
+<!-- loj:item number=11 display-length=2 -->
+十一道路ニ於テ放歌高聲ヲ發シテ制止ヲ肯セサル者
 <!-- loj:end-item -->
-<!-- loj:item number=12 -->
-十二　酩酊シテ路上ニ喧噪シ又ハ醉臥シタル者
+<!-- loj:item number=12 display-length=2 -->
+十二酩酊シテ路上ニ喧噪シ又ハ醉臥シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=13 -->
-十三　路上ノ常燈ヲ消シタル者
+<!-- loj:item number=13 display-length=2 -->
+十三路上ノ常燈ヲ消シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=14 -->
-十四　人家ノ牆壁ニ貼紙及ヒ樂書シタル者
+<!-- loj:item number=14 display-length=2 -->
+十四人家ノ牆壁ニ貼紙及ヒ樂書シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=15 -->
-十五　邸宅ノ番號標札招牌又ハ貸家賣家ノ貼紙其他報告ノ榜標等ヲ毀損シタル者
+<!-- loj:item number=15 display-length=2 -->
+十五邸宅ノ番號標札招牌又ハ貸家賣家ノ貼紙其他報告ノ榜標等ヲ毀損シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=16 -->
-十六　他人ノ田野園囿ニ於テ菜菓ヲ採食シ又ハ花卉ヲ採折シタル者
+<!-- loj:item number=16 display-length=2 -->
+十六他人ノ田野園囿ニ於テ菜菓ヲ採食シ又ハ花卉ヲ採折シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=17 -->
-十七　公園ノ規則ヲ犯シタル者
+<!-- loj:item number=17 display-length=2 -->
+十七公園ノ規則ヲ犯シタル者
 <!-- loj:end-item -->
-<!-- loj:item number=18 -->
-十八　通路ナキ他人ノ田圃ヲ通行シ又ハ牛馬ヲ牽入レタル者
+<!-- loj:item number=18 display-length=2 -->
+十八通路ナキ他人ノ田圃ヲ通行シ又ハ牛馬ヲ牽入レタル者
 <!-- loj:end-item -->
 <!-- loj:end-paragraph -->
 #### 第四百三十條
