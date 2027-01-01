@@ -8,7 +8,9 @@ permissions:
   contents: read
 jobs:
   law:
-    uses: law-of-japan/loj-validator/.github/workflows/validate-law.yml@9e73e435a6688cb82a85841751c4cbf941c30fe7
+    uses: law-of-japan/loj-validator/.github/workflows/validate-law.yml@c25847988837ef33196aee1af1cfb8d6d9cbf84b
     with:
-      validator-ref: 9e73e435a6688cb82a85841751c4cbf941c30fe7
+      validator-ref: c25847988837ef33196aee1af1cfb8d6d9cbf84b
+      validator-version: 0.2.2
+      validator-sha256: b19bdad9827d1a2b312736b3326829ed69a54757f2f31e8e8f520e28d1b08208
       change-base: ${{ github.event.pull_request.base.sha || (!github.event.created && github.event.before) || '' }}
