@@ -20,7 +20,105 @@ sources:
   title: Wikisource 刑法 (明治13年太政官布告第36号)（法令全書を底本とする翻刻）
   uri: https://ja.wikisource.org/wiki/%E5%88%91%E6%B3%95_(%E6%98%8E%E6%B2%BB13%E5%B9%B4%E5%A4%AA%E6%94%BF%E5%AE%98%E5%B8%83%E5%91%8A%E7%AC%AC36%E5%8F%B7)
   glyphPreservation: unknown
-relations: []
+- id: kanpo-18980621
+  kind: promulgation
+  title: 明治三十一年六月二十一日官報號外（国立国会図書館デジタルコレクション pid/2947780）
+  uri: https://dl.ndl.go.jp/pid/2947780/1/22
+  glyphPreservation: preserved
+  fixed: sha256:534dc10e4a05c9ea70c5421500a55051efd9eb4779ab77e25f7d6a140e42d048 image/jpeg 22コマ
+- id: kanpo-18980622
+  kind: promulgation
+  title: 明治三十一年六月二十二日官報第四千四百九十二號（国立国会図書館デジタルコレクション pid/2947781）
+  uri: https://dl.ndl.go.jp/pid/2947781/1/1
+  glyphPreservation: preserved
+  fixed: sha256:63ee1036441b8a3e652b3c59fca5b432f60e8e2a3646866027a216c59cbc20fd image/jpeg 1コマ
+relations:
+- id: rel-m31-11
+  type: amends
+  from:
+    id: 5c04s3scdc
+    label: 明治三十一年法律第十一號
+  promulgated:
+    state: date
+    value: '1898-06-21'
+    raw: 明治三十一年六月二十一日
+    precision: day
+    evidence:
+    - source: kanpo-18980621
+      locator: 22コマ 號外の発行日
+    verification:
+      state: confirmed
+  evidence:
+  - source: kanpo-18980621
+    locator: 22コマ 二四〜二五頁 法律第十一號 民法施行法 第十四條
+  verification:
+    state: confirmed
+  status: active
+  items:
+  - id: i1
+    scope:
+      text: 刑法第十條第三號、第三十五條、第三十六條
+    effective:
+      state: date
+      value: '1898-07-16'
+      raw: 明治三十一年七月十六日
+      precision: day
+      delegation:
+        raw: 本法ハ民法施行ノ日ヨリ之ヲ施行ス
+        evidence:
+        - source: kanpo-18980621
+          locator: 22コマ 二五頁 第十一條
+      determinedBy:
+        record:
+          id: qb53g6p458
+          label: 明治三十一年勅令第百二十三號
+        evidence:
+        - source: kanpo-18980622
+          locator: 1コマ 二八一頁 勅令第百二十三號「明治二十九年法律第八十九號民法第一編第二編第三編…ハ明治三十一年七月十六日ヨリ之ヲ施行ス」
+      evidence:
+      - source: kanpo-18980621
+        locator: 22コマ 二五頁 第十一條
+      - source: kanpo-18980622
+        locator: 1コマ 二八一頁 勅令第百二十三號
+      verification:
+        state: confirmed
+    evidence:
+    - source: kanpo-18980621
+      locator: 22コマ 二五頁 第十四條第一項
+    verification:
+      state: confirmed
+  - id: i2
+    scope:
+      text: 刑法第五十五條中「行政ノ處分ヲ以テ治產ノ禁ノ幾分ヲ免スルヿヲ得但」ノ二十三字
+    effective:
+      state: date
+      value: '1898-07-16'
+      raw: 明治三十一年七月十六日
+      precision: day
+      delegation:
+        raw: 本法ハ民法施行ノ日ヨリ之ヲ施行ス
+        evidence:
+        - source: kanpo-18980621
+          locator: 22コマ 二五頁 第十一條
+      determinedBy:
+        record:
+          id: qb53g6p458
+          label: 明治三十一年勅令第百二十三號
+        evidence:
+        - source: kanpo-18980622
+          locator: 1コマ 二八一頁 勅令第百二十三號「明治二十九年法律第八十九號民法第一編第二編第三編…ハ明治三十一年七月十六日ヨリ之ヲ施行ス」
+      evidence:
+      - source: kanpo-18980621
+        locator: 22コマ 二五頁 第十一條
+      - source: kanpo-18980622
+        locator: 1コマ 二八一頁 勅令第百二十三號
+      verification:
+        state: confirmed
+    evidence:
+    - source: kanpo-18980621
+      locator: 22コマ 二五頁 第十四條第二項
+    verification:
+      state: confirmed
 revisions:
 - id: bn6djts3
   label: 制定時
@@ -62,6 +160,56 @@ revisions:
     correctionsSurveyed:
       state: unsurveyed
       reason: 布告の正誤は未調査。誤植と見られる第三編第二章第四節の見出しの「節四節」と第四百一條の「寄藏」は、紙面のまま収めた
+  status: active
+- id: 7xqakwaq
+  label: 明治三十一年法律第十一號（民法施行法）による改正後
+  basedOn: bn6djts3
+  basis:
+  - relation: rel-m31-11
+    items:
+    - i1
+    - i2
+  effective:
+    state: date
+    value: '1898-07-16'
+    raw: 明治三十一年七月十六日
+    precision: day
+    delegation:
+      raw: 本法ハ民法施行ノ日ヨリ之ヲ施行ス
+      evidence:
+      - source: kanpo-18980621
+        locator: 22コマ 二五頁 第十一條
+    determinedBy:
+      record:
+        id: qb53g6p458
+        label: 明治三十一年勅令第百二十三號
+      evidence:
+      - source: kanpo-18980622
+        locator: 1コマ 二八一頁 勅令第百二十三號「明治二十九年法律第八十九號民法第一編第二編第三編…ハ明治三十一年七月十六日ヨリ之ヲ施行ス」
+    evidence:
+    - source: kanpo-18980621
+      locator: 22コマ 二五頁 第十一條
+    - source: kanpo-18980622
+      locator: 1コマ 二八一頁 勅令第百二十三號
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: hourei-zensho-m13
+      locator: 第三十六號 布告文（80コマ左頁 一〇一頁）
+    - source: hourei-zensho-m13
+      locator: 別册 刑法目錄（80コマ左頁〜83コマ右頁 一〇一〜一〇六頁）
+    - source: hourei-zensho-m13
+      locator: 第一條〜第四百三十條（83コマ右頁 一〇六頁〜111コマ左頁 一六三頁）
+    - source: kanpo-18980621
+      locator: 22コマ 二五頁 第十四條
+    glyphCheck: unverified
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 布告と民法施行法の正誤は未調査。誤植と見られる第三編第二章第四節の見出しの「節四節」と第四百一條の「寄藏」は、制定時の版と同じく紙面のまま収めた
   status: active
 coverage:
   state: unconfirmed
