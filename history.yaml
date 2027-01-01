@@ -61,7 +61,7 @@ revisions:
     glyphCheck: unverified
     correctionsSurveyed:
       state: unsurveyed
-      reason: 布告の正誤は未調査。第三編第二章第四節の見出しは紙面では「節四節」と印刷されているが、見出しの形（HEAD-01）に合わないため、目錄と節の順により「第四節」と起こした。第四百一條の「寄藏」は紙面のまま収めた
+      reason: 布告の正誤は未調査。誤植と見られる第三編第二章第四節の見出しの「節四節」と第四百一條の「寄藏」は、紙面のまま収めた
   status: active
 coverage:
   state: unconfirmed
