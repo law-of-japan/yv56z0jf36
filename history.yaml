@@ -54,6 +54,10 @@ sources:
   kind: index
   title: 国立国会図書館 日本法令索引 刑法（明治13年7月17日太政官布告第36号）の法令沿革（2027年1月1日閲覧）
   uri: https://hourei.ndl.go.jp/simple/detail?lawId=0000000090
+- id: ndl-dajokan
+  kind: index
+  title: 国立国会図書館 日本法令索引〔明治前期編〕 刑法改定（明治13年7月17日太政官第36号布告）の法令沿革（2027年1月2日閲覧）
+  uri: https://dajokan.ndl.go.jp/#/detail?lawId=00017590
 relations:
 - id: rel-m31-11
   type: amends
@@ -338,12 +342,16 @@ termination:
 - type: repealed
   relation: rel-m40-45
 coverage:
-  state: unconfirmed
+  state: confirmed
   surveyed:
   - text: 日本法令索引の法令沿革を手がかりに、本文を改めた法令として明治三十一年法律第十一號（民法施行法）の1件、廃止した法令として明治四十年法律第四十五號を確かめ、どちらも官報で本文を確かめた。日本法令索引は効力を「一部有効」とする。
     evidence:
     - source: ndl-hourei
       locator: 法令の基本情報（効力）、法令沿革
+  - text: 日本法令索引が扱わない公文式施行（明治十九年二月）より前は、日本法令索引〔明治前期編〕の法令沿革20件で確かめた。明治四十年法律第四十五號による廃止1件のほかは「参看」8件と「参考」11件で、改正の記録はない。
+    evidence:
+    - source: ndl-dajokan
+      locator: 法令沿革（20件）
   knownGaps:
   - text: 刑法施行法第二十五條第一項の各号を後に削った法律（明治四十二年法律第四号・第三十九号、明治四十三年法律第五十三号、大正十一年法律第七十一号、平成十年法律第百十四号）は、旧刑法の本文を改めないので関係に記録していない。その結果、廃止の後に効力が残る規定の範囲の変化は、記録に表れない。
   - text: 刑法施行法のうち、適用の条件に記録した第二十條・第二十一條・第二十五條・第三十七條のほかの規定（刑の対照等）は、条件に当たるかを網羅的に調べていない。
